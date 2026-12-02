@@ -414,20 +414,32 @@ Data
 Grant Proposals
 ===============
 
-1. `Jason K. Moore`, `Patrick Forbes`, `José Alfonso Farías`, and `Looka Schoneveld`, "`Balance in the Loop: A Compact Human-in-the-loop Simulator for Natural Bicycle Motion <http://>`__", NWO Demonstrator, 2026-03-19, €200k, Rejected
-2. `Jason K. Moore`, "`Bicycle Simulator <http://>`__", TU Delft Transport Institute, 2026-02, €30k, Granted
-3. `Jason K. Moore`, `Georgios Papaioannou`, `Riender Happee`, and `Jules Ronné`, "`Research facility for studying bicycle vibrations with regards to bicyclists health, comfort, and performance <http://>`__", TU Delft Mechanical Engineering Transport and Mobility Theme, 2026, €15k, Granted
-4. `Jason K. Moore`, `Georgios Papaioannou`, `Riender Happee`, and `Jules Ronné`, "`Vibration Health Effects of Children in Vehicles <http://>`__", TU Delft Mechanical Engineering Health Theme, 2025, €15k, Granted
-5. `Riender Happee`, `Brecht Daams`, `Arjo Loeve`, `Georgios Papaioannou`, and `Jason Moore`, "`Vibration Health Effects of Children in Vehicles <http://>`__", VeiligheidNL, 2024, €65k, Granted
-6. `Leila Alizadehsaravi`, "`2023 Delft University of Technology DEWIS Award Winner <https://www.tudelft.nl/en/2023/dewis/leila-alizadehsaravi-2023-dewis-award-winner>`__", , 2023-12-22
-7. `Holger Ceasar` and `Jason K. Moore`, "`Sustainable Transportation Planning Via Bicycle-based Data Collection <http://>`__", TU Delft Climate Action Research and Education Seed Call, 2023, €30k, Granted
-8. `Holger Ceasar` and `Jason K. Moore`, "`Modeling bicycle behavior from visual stimulus to neuromuscular control ability <http://>`__", 3mE Cohesion Proposal, 2023, €100k, Granted
-9. `Jason Moore` and `Azita Dabiri`, "`Integrated Micro and Macroscopic Methods for Safe and Efficient Traffic of Connected Vulnerable Bicyclists and Automated Vehicles <http://>`__", TU Delft Faculty of Mechanical, Maritime, and Materials Engineering, 2022, €200k, Granted
-10. `Yanqiu Huang`, `Paul Havinga`, `Karst Geurs`, `Frauke Behrendt`, `Marieke Martens`, `Jason Moore`, `Jacky Bourgeois`, and `Gerd Korteum`, "`Community Funding Proposal for Making Bikes Smarter <http://>`__", 4TU.NIRICT, 2021-10, €15k, Granted
-11. `Aaron Meurer`, `Jason K. Moore`, and `Oscar Benjamin`, "`SymPy CZI EOSS Round 4 Application <https://doi.org/10.6084/m9.figshare.16590053.v1>`__", Chan-Zuckerberg Foundation, 2021/09/08, $395k, Granted
-12. `Delmar Larsen` and `Jason K. Moore`, "`Expanding the LibreTexts Project into the Next-Generation Hub for Construction, Dissemination, and Usage of Open Educational Resource Textbooks <http://>`__", United States Department of Education, 2018, $5M, Granted
-13. `Jason K. Moore`, "`Influence of Culture on Mechanical Design: A Proposal For an Undergraduate Exchange and Design Competition Between Japanese and American Students <https://doi.org/10.6084/m9.figshare.5656105.v1>`__", UC Davis Global Affairs, 2017, $24k,Granted
-14. `Jason K. Moore`, "`Development of an Interactive Textbook Backed by Cloud Infrastructure to Pilot Active Computational Learning in an Upper Level Mechanical Vibrations Engineering Course <https://doi.org/10.6084/m9.figshare.5229886.v1>`__", UC Davis Teaching and Learning, 2017, $22k, Granted
+1. `Jason K. Moore` and `Georgios Papaioannou`, "`LowVibe: Lowering Vibrations for Comfortable, Healthy, and Efficient Cycling <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2026-05-29, €950k, Submitted
+2. `Jason K. Moore`, `Patrick Forbes`, `José Alfonso Farías`, and `Looka Schoneveld`, "`Balance in the Loop: A Compact Human-in-the-loop Simulator for Natural Bicycle Motion <http://>`__", NWO Demonstrator, 2026-03-19, €200k, Rejected
+3. `Jason K. Moore`, "`Bicycle Simulator <http://>`__", TU Delft Transport Institute, 2026-02, €30k, Granted
+4. `Jason K. Moore`, `Georgios Papaioannou`, `Riender Happee`, and `Jules Ronné`, "`Research facility for studying bicycle vibrations with regards to bicyclists health, comfort, and performance <http://>`__", TU Delft Mechanical Engineering Transport and Mobility Theme, 2026, €15k, Granted
+5. `Jason K. Moore` and `Georgios Papaioannou`, "`GOLDEN-RIDE: Isoleren van RIDE-trillingen voor maximale prestatieverbetering bij para-wielrennen en paratriatlon <http://>`__", ZonMW, 2025-10-14, €50k, Rejected
+6. `Jason K. Moore`, `Georgios Papaioannou`, `Riender Happee`, and `Jules Ronné`, "`Vibration Health Effects of Children in Vehicles <http://>`__", TU Delft Mechanical Engineering Health Theme, 2025, €15k, Granted
+7. `Jason K. Moore`, `Jan Andersson`, `Selim Solmaz`, `Camelo D'Agostino`, `Felix Dauer`, and `Robert Shorten`, "`Cooperative Cycling Systems (CoCycle) <http://>`__", European Innovation Council, 2024, €3M, Rejected
+8. `Patrick Forbes` and `Jason K. Moore`, "`Bicycling through the labyrinth: unravelling the vestibular influence on human-machine balance control <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2024, €50k, Rejected
+9. `Riender Happee`, `Brecht Daams`, `Arjo Loeve`, `Georgios Papaioannou`, and `Jason Moore`, "`Vibration Health Effects of Children in Vehicles <http://>`__", VeiligheidNL, 2024, €65k, Granted
+10. `Leila Alizadehsaravi`, "`2023 Delft University of Technology DEWIS Award Winner <https://www.tudelft.nl/en/2023/dewis/leila-alizadehsaravi-2023-dewis-award-winner>`__", , 2023-12-22
+11. `Holger Ceasar` and `Jason K. Moore`, "`Sustainable Transportation Planning Via Bicycle-based Data Collection <http://>`__", TU Delft Climate Action Research and Education Seed Call, 2023, €30k, Granted
+12. `Holger Ceasar` and `Jason K. Moore`, "`Modeling bicycle behavior from visual stimulus to neuromuscular control ability <http://>`__", 3mE Cohesion Proposal, 2023, €100k, Granted
+13. `Patrick Forbes` and `Jason K. Moore`, "`Cycling through the labyrinth: identifying independent and parallel control mechanisms for bicycle balance <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2022-10, €100k, Rejected
+14. `Jason K. Moore`, "`Survey to Increase Adoption of Sharing Early Research Results through Preprints by Engineering Researchers <http://>`__", Open Science Community Delft, 2022-09-09, €6k, Granted, Declined
+15. `Jason K. Moore` and `Patrick Forbes`, "`Bicycling through the labyrinth: unraveling balance control in human-machine interfaces <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2022, €50k, Rejected
+16. `Jason K. Moore`, "`Phyling Instrumented Skateboard with Data Logger <http://>`__", BioMechanical Engineering Department, 2022, €9k, Rejected
+17. `Jason Moore` and `Azita Dabiri`, "`Integrated Micro and Macroscopic Methods for Safe and Efficient Traffic of Connected Vulnerable Bicyclists and Automated Vehicles <http://>`__", TU Delft Faculty of Mechanical, Maritime, and Materials Engineering, 2022, €200k, Granted
+18. `Yanqiu Huang`, `Paul Havinga`, `Karst Geurs`, `Frauke Behrendt`, `Marieke Martens`, `Jason Moore`, `Jacky Bourgeois`, and `Gerd Korteum`, "`Community Funding Proposal for Making Bikes Smarter <http://>`__", 4TU.NIRICT, 2021-10, €15k, Granted
+19. `Aaron Meurer`, `Jason K. Moore`, and `Oscar Benjamin`, "`SymPy CZI EOSS Round 4 Application <https://doi.org/10.6084/m9.figshare.16590053.v1>`__", Chan-Zuckerberg Foundation, 2021/09/08, $395k, Granted
+20. `Jason K. Moore`, `Devin Berg`, `Emmy Tsang`, and `Alenka Princic`, "`Sustaining and Growing Engineering Preprints with engrXiv <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2021-05-18, €26k, Rejected
+21. `Leila Alizadehsaravi`, `Jason K. Moore`, and `Arend L. Schwab`, "`YottaBike: Single-Track Vehicle and Rider Data Harmonization to Maximize Interoperability and Reusability <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2021-05-18, €45k, Rejected
+22. `Patrick Forbes` and `Jason K. Moore`, "`Cycling through the labyrinth: independent and parallel control mechanisms for bicycle balance <http://>`__", Nederlandse Organisatie voor Wetenschappelijk Onderzoek, 2021-03, €50k, Rejected
+23. `Laura Marchal-Crespo` and `Jason K. Moore`, "`Learning to Bicycle with Robotic Assistance <http://>`__", TU Delft Faculty of Mechanical, Maritime, and Materials Engineering, 2020-12-17, $65k, Rejected
+24. `Delmar Larsen` and `Jason K. Moore`, "`Expanding the LibreTexts Project into the Next-Generation Hub for Construction, Dissemination, and Usage of Open Educational Resource Textbooks <http://>`__", United States Department of Education, 2018, $5M, Granted
+25. `Jason K. Moore` and `Petros Abraha`, "`Influence of Culture on Mechanical Design: A Proposal For an Undergraduate Exchange and Design Competition Between Japanese and American Students <https://doi.org/10.6084/m9.figshare.5656105.v1>`__", UC Davis Global Affairs, 2017, $24k,Granted
+26. `Jason K. Moore` and `Kenneth Lyons`, "`Development of an Interactive Textbook Backed by Cloud Infrastructure to Pilot Active Computational Learning in an Upper Level Mechanical Vibrations Engineering Course <https://doi.org/10.6084/m9.figshare.5229886.v1>`__", UC Davis Teaching and Learning, 2017, $22k, Granted
 
 Presentations
 =============
