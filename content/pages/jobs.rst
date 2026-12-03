@@ -75,6 +75,10 @@ in finding students for [#]_:
      - Date posted
      - Partners
      - Type
+   * - `Active Tilting Four Wheeler <https://mechmotum.s3.us-east-005.dream.io/active-tilting-fourwheeler.pdf>`_
+     - 2026-12-03
+     - Piet Noordzij & Hollebrandse Engineering
+     - Internship
    * - `Development of a Proof of Concept of the ParaBike
        <https://github.com/mechmotum/ideas/issues/62>`_
      - 2026-09-18
