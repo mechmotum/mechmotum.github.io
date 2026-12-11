@@ -59,12 +59,12 @@ Current Funders and Partners
    :align: center
    :width: 100%
 
-   * - .. image:: https://mechmotum.s3.us-east-005.dream.io/logo-dsm-firmenich-postnl.svg
+   * - .. image:: https://mechmotum.s3.us-east-005.dream.io/logo-van-raam.png
           :width: 100%
           :target: https://www.teamdsmfirmenich-postnl.com/
-     - .. image:: https://mechmotum.s3.us-east-005.dream.io/
+     - .. image:: https://mechmotum.s3.us-east-005.dream.io/logo-team-picnic-postnl.png
           :width: 100%
-          :target: none
+          :target: https://www.teamdsmfirmenich-postnl.com/
 
 Past Funders and Partners
 =========================
