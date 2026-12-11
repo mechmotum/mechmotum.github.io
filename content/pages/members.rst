@@ -101,9 +101,8 @@ Masters of Science Students
    * - |headshot-missing|
      - | **Stephen Lin** [TUD, Oct 2025-present]
        | *Testing the Balance Assist Bicycle in Low Friction Falls*
-     - |headshot-nieman-neville|
-     - | **Neville Nieman** [TUD, Aug 2024-present]
-       | *Optimization of Time Trial Power Strategy*
+     -
+     -
 
 .. |headshot-luiks-dena| image:: https://mechmotum.s3.us-east-005.dream.io/headshot-luiks-dena.jpg
    :width: 100px
@@ -242,6 +241,12 @@ https://repository.tudelft.nl.
      - Dates
      - Project
      - Supervisors
+   * - Neville Nieman
+     - TUD
+     - Aug 2024-Dec 2026
+     - `Optimizing Individual Time Trial Performance in Cycling
+       <https://resolver.tudelft.nl/uuid:5215b812-66a3-4b94-8a29-fd44b1b3e23e>`_
+     - `S. Groot, J. K. Moore`
    * - Luna Compen
      - TUD
      - Oct 2025-Sep 2026
